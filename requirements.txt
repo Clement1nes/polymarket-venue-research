@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy
+pyarrow
+requests
+typesafe-sdk==0.7.5
+pytest
+py-clob-client==0.34.6
